@@ -5,7 +5,7 @@ Various code repositories used for research on **inter-layer connectivity**.
 For reference, see:
 
 - **ACN:** https://arxiv.org/abs/2506.09714
-- **H-ACN:** https://openreview.net/pdf?id=ORSclmXC6X
+- **H-ACN:** https://arxiv.org/abs/2612.06527
 
 ## Code and Attribution
 
